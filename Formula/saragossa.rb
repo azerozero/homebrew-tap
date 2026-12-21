@@ -1,9 +1,9 @@
 class Saragossa < Formula
   desc "Pure-Rust Metal inference engine for Apple Silicon LLMs, STT and TTS"
   homepage "https://github.com/azerozero/saragossa"
-  version "0.3.41"
+  version "0.4.0"
   url "https://github.com/azerozero/saragossa/releases/download/v#{version}/saragossa-v#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "e6395fd4bc490b6b1f4eba429a3449b6e931b7d30326aaf431fc2b08c30318ef"
+  sha256 "91bfb1ba6557936e17f4718642ceff8d5c3422320ff75d646d7dbe510d758465"
   license "Apache-2.0"
 
   depends_on arch: :arm64
@@ -16,12 +16,12 @@ class Saragossa < Formula
 
   def caveats
     <<~EOS
-      saragossa compile ses kernels Metal au premier lancement
-      (MTLDevice newLibraryWithSource). Cela requiert la Metal Toolchain :
+      saragossa compiles its Metal kernels on first launch
+      (MTLDevice newLibraryWithSource). This requires the Metal Toolchain:
 
         xcodebuild -downloadComponent MetalToolchain
 
-      Les poids de modèle sont résolus depuis Hugging Face au premier run :
+      Model weights are resolved from Hugging Face on the first run:
 
         saragossa run mlx-community/Qwen3-4B-4bit
         saragossa list
