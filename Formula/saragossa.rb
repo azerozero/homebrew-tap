@@ -1,9 +1,9 @@
 class Saragossa < Formula
   desc "Pure-Rust Metal inference engine for Apple Silicon LLMs, STT and TTS"
   homepage "https://github.com/azerozero/saragossa"
-  version "0.4.2"
+  version "0.4.3"
   url "https://github.com/azerozero/saragossa/releases/download/v#{version}/saragossa-v#{version}-aarch64-apple-darwin.tar.gz"
-  sha256 "65c084cfd034e3e998c566ecd76f274453f6875074043791221e8a7051b6ad3c"
+  sha256 "a7ed7fd2d30ee09d01e812b1c4904529cc58eab30265ca37c683f85c22624598"
   license "Apache-2.0"
 
   depends_on arch: :arm64
